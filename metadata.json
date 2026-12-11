@@ -1,0 +1,6 @@
+{
+  "name": "AI & ML Student Portfolio",
+  "description": "A modern, customizable personal portfolio website for a B.Tech Artificial Intelligence and Machine Learning student.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
